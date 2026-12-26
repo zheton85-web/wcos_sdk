@@ -12,7 +12,7 @@ class WCOSGymEnv(gym.Env):
 
     def __init__(
         self,
-        base_url: str = os.getenv("WCOS_API_URL", "https://onrender.com"),
+        base_url: str = os.getenv("WCOS_API_URL", "https://verge-9h1f.onrender.com"),
         api_key: str = os.getenv("WCOS_API_KEY", "your-alpha-api-key"),
         scenario: str = "sudden_pedestrian",
         max_steps: int = 500,
