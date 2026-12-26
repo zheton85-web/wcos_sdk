@@ -6,7 +6,7 @@ import random
 import time
 from wcos_sdk import WCOSEnv, WCOSAction
 
-API_URL = os.getenv("WCOS_API_URL", "https://onrender.com")
+API_URL = os.getenv("WCOS_API_URL", "https://verge-9h1f.onrender.com")
 API_KEY = os.getenv("WCOS_API_KEY", "your-alpha-api-key")
 
 SCENARIOS = ["road_blockage", "sudden_pedestrian", "signal_failure", "storm_surge"]
